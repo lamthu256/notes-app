@@ -18,19 +18,6 @@ Một ứng dụng ghi chú đơn giản được xây dựng bằng **React + V
 - CSS
 - localStorage
 
-## Cấu trúc thư mục
-
-notes-app/
-│── src/
-│ ├── App.jsx
-│ ├── NoteEditor.jsx
-│ ├── NoteList.jsx
-│ ├── index.css
-│ └── main.jsx
-│── index.html
-│── package.json
-│── README.md
-
 ## Cài đặt & chạy
 
 ```bash
