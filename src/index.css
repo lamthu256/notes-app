@@ -1,0 +1,101 @@
+.app {
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #273671;
+}
+
+.note-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.note-editor button {
+  background: #273671;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.toolbar button {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: #273671;
+  color: #f0f0f0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.toolbar button:hover {
+  color: #273671;
+  background: #f0f0f0;
+}
+
+.editor {
+  min-height: 120px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  background: white;
+}
+
+.editor:empty:before {
+  content: attr(placeholder);
+  color: gray;
+  pointer-events: none;
+}
+
+.note {
+  border: 1px solid #273671;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  background: white;
+}
+
+.note:hover {
+  background: #f0f0f0;
+}
+
+.note-preview {
+  white-space: pre-line;
+  word-break: break-word;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #d9363e;
+}
